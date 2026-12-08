@@ -21,7 +21,6 @@ Feito em Rust com [egui](https://github.com/emilk/egui) (interface),
 - [Gerar o instalador](#gerar-o-instalador)
 - [Arquitetura](#arquitetura)
 - [Problemas comuns](#problemas-comuns)
-- [VB-Cable e licença](#vb-cable-e-licença)
 
 ---
 
@@ -261,11 +260,3 @@ Decisões que importam:
 | Não ouço os sons | Ligue *Monitor → Ouvir os sons também* e escolha seu fone. |
 | Atalho “já está em uso” | Outro programa registrou a mesma combinação: escolha outra. |
 | Som cortado na chamada | Desligue a supressão de ruído e a detecção automática de sensibilidade. |
-
-## VB-Cable e licença
-
-O [VB-Cable](https://vb-cable.com) é um driver *donationware* da VB-Audio (Vincent Burel) e
-não faz parte deste projeto. A licença dele **não permite embutir o VB-Cable no instalador de
-outro programa sem autorização do autor**; por isso o `EchoPad-Setup.exe` deste repositório é
-para **uso pessoal** e não deve ser redistribuído. Se você gostou do VB-Cable, considere fazer
-uma doação em [vb-audio.com](https://vb-audio.com).
