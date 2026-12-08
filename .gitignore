@@ -1,0 +1,4 @@
+/target
+# Installer build outputs (stage holds the VB-Cable driver pack: never commit it)
+/installer/stage
+/installer/Output
