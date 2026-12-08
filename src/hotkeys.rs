@@ -1,4 +1,4 @@
-//! System-wide hotkeys: work while you are in-game / in Discord.
+//! System-wide hotkeys: work while you are in-game or in another app.
 
 use std::collections::HashMap;
 use std::path::PathBuf;

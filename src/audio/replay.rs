@@ -272,7 +272,7 @@ impl Replay {
         Ok(path)
     }
 
-    /// Plays the last saved replay through every output (Discord + monitor).
+    /// Plays the last saved replay through every output (virtual cable + monitor).
     pub fn play_last(&self) -> Result<(), String> {
         match self.last() {
             Some(path) => self.play(&path),
@@ -283,7 +283,7 @@ impl Replay {
         }
     }
 
-    /// Plays a saved replay through every output (Discord + monitor).
+    /// Plays a saved replay through every output (virtual cable + monitor).
     pub fn play(&self, path: &Path) -> Result<(), String> {
         let result = Some(path)
             .filter(|p| p.exists())

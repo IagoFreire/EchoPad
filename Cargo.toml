@@ -2,7 +2,7 @@
 name = "echopad"
 version = "0.1.0"
 edition = "2021"
-description = "Soundpad simples: toca áudios no seu microfone (via cabo virtual) para o Discord"
+description = "Soundboard simples: toca áudios no seu microfone (via cabo virtual)"
 
 [dependencies]
 eframe = "0.31"

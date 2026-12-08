@@ -124,7 +124,7 @@ pub fn meter(ui: &mut egui::Ui, level: f32) {
 }
 
 fn virtual_section(ui: &mut egui::Ui, cfg: &mut Config, info: &SidebarInfo, out: &mut SidebarOut) {
-    section(ui, "Microfone virtual (Discord)", |ui| {
+    section(ui, "Microfone virtual", |ui| {
         match info.virtual_name {
             None if info.starting => status_pill(ui, false, "Iniciando áudio…"),
             Some(_) => status_pill(ui, true, "Cabo virtual ativo"),
@@ -150,7 +150,7 @@ fn virtual_section(ui: &mut egui::Ui, cfg: &mut Config, info: &SidebarInfo, out:
         meter(ui, info.meters.0);
         ui.add_space(2.0);
         ui.label(
-            RichText::new("No Discord: Configurações → Voz e vídeo → Dispositivo de entrada = CABLE Output")
+            RichText::new("No app de voz, escolha CABLE Output como microfone.")
                 .color(theme::MUTED)
                 .size(12.0),
         );
@@ -285,7 +285,7 @@ fn recording_controls(ui: &mut egui::Ui, cfg: &mut Config, info: &SidebarInfo, o
         }
     });
     ui.label(
-        RichText::new("Grava o que você ouve (Discord, jogo) + sua voz.")
+        RichText::new("Grava o que você ouve (chamada, jogo) + sua voz.")
             .color(Color32::from_gray(120))
             .size(12.0),
     );

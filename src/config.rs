@@ -83,7 +83,7 @@ pub struct AudioSettings {
     pub monitor_enabled: bool,
     /// None = system default input.
     pub input_device: Option<String>,
-    /// Mix your real mic into the virtual cable so Discord still hears you.
+    /// Mix your real mic into the virtual cable so the call still hears you.
     pub passthrough: bool,
     /// "Só pra mim": play sounds only on the monitor, not into the mic.
     pub only_me: bool,

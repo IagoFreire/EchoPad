@@ -26,7 +26,7 @@ use crate::config::{AudioSettings, ReplaySettings, Trim};
 struct OutputHandle {
     state: Arc<Mutex<OutputState>>,
     rate: u32,
-    /// The virtual cable (what Discord hears), as opposed to your monitor.
+    /// The virtual cable (what the voice app hears), as opposed to your monitor.
     is_virtual: bool,
 }
 
@@ -594,7 +594,7 @@ mod tests {
         player.set_outputs(vec![cable.clone(), monitor.clone()]);
 
         player.play(1, &path, 1.0, Trim::default()).unwrap();
-        assert!(cable.state.lock().unwrap().is_playing(), "normal mode reaches Discord");
+        assert!(cable.state.lock().unwrap().is_playing(), "normal mode reaches the virtual cable");
 
         player.set_only_me(true);
         assert!(!cable.state.lock().unwrap().is_playing(), "switching on silences the cable");

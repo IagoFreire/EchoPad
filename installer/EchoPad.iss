@@ -39,7 +39,7 @@ UsedUserAreasWarning=no
 Name: "ptbr"; MessagesFile: "compiler:Languages\BrazilianPortuguese.isl"
 
 [Tasks]
-Name: "vbcable"; Description: "Instalar o VB-Cable (microfone virtual para o Discord) · donationware de www.vb-cable.com"
+Name: "vbcable"; Description: "Instalar o VB-Cable (microfone virtual) · donationware de www.vb-cable.com"
 Name: "desktopicon"; Description: "Criar atalho na Área de Trabalho"
 
 [Files]

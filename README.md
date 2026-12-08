@@ -1,7 +1,7 @@
 # EchoPad
 
-Soundboard para Windows que toca áudios **no seu microfone** para o Discord (ou qualquer
-app de voz), com atalhos globais que funcionam dentro do jogo e um **replay** que grava
+Soundboard para Windows que toca áudios **no seu microfone** em qualquer app de voz
+ou chamada, com atalhos globais que funcionam dentro do jogo e um **replay** que grava
 sempre os últimos segundos do que você ouve.
 
 Feito em Rust com [egui](https://github.com/emilk/egui) (interface),
@@ -14,7 +14,7 @@ Feito em Rust com [egui](https://github.com/emilk/egui) (interface),
 
 - [Como funciona](#como-funciona)
 - [Instalação](#instalação)
-- [Configurar o Discord](#configurar-o-discord)
+- [Configurar o app de voz](#configurar-o-app-de-voz)
 - [Usando](#usando)
 - [Onde ficam os arquivos](#onde-ficam-os-arquivos)
 - [Compilar do código](#compilar-do-código)
@@ -29,15 +29,15 @@ Feito em Rust com [egui](https://github.com/emilk/egui) (interface),
 
 ```
  seus sons ─┐
-            ├─► mixer ─► CABLE Input (VB-Cable) ─► CABLE Output ─► Discord (microfone)
+            ├─► mixer ─► CABLE Input (VB-Cable) ─► CABLE Output ─► app de voz (microfone)
  seu mic  ──┘     │
                   └────► seu fone (monitor, opcional)
 ```
 
 O EchoPad não mexe no seu microfone de verdade. Ele toca os sons (e, se você quiser,
 repassa a sua voz) num **cabo de áudio virtual**, o [VB-Cable](https://vb-cable.com).
-No Discord você escolhe o *CABLE Output* como microfone, e seus amigos ouvem sua voz e os
-sons juntos.
+No app de voz você escolhe o *CABLE Output* como microfone, e quem está na chamada ouve sua
+voz e os sons juntos.
 
 ## Instalação
 
@@ -70,15 +70,15 @@ administrador e reinicie o PC.
 
 **Requisitos:** Windows 10 ou 11, 64 bits.
 
-## Configurar o Discord
+## Configurar o app de voz
 
-*Configurações do usuário → Voz e vídeo → Dispositivo de entrada* = **CABLE Output (VB-Audio
-Virtual Cable)**.
+Nas configurações de áudio do app de voz ou chamada, escolha como **microfone / dispositivo
+de entrada** o **CABLE Output (VB-Audio Virtual Cable)**.
 
 Se quiser que seus amigos ouçam sua voz junto com os sons, deixe ligado
 **“Enviar meu microfone junto”** no EchoPad (barra lateral → *Sua voz*).
 
-> Dica: no Discord, desligue a *Supressão de ruído* e ajuste a *Sensibilidade de entrada*,
+> Dica: no app de voz, desligue a *supressão de ruído* e ajuste a *sensibilidade de entrada*,
 > senão os sons podem ser cortados como se fossem ruído.
 
 ## Usando
@@ -98,7 +98,7 @@ A faixa **PRONTO / TOCANDO** mostra o que está tocando, com progresso e botão 
 
 ### Atalhos globais
 
-Funcionam com o jogo em tela cheia ou com o Discord em foco.
+Funcionam com o jogo em tela cheia ou com outro app em foco.
 
 - **Atalho de um som:** botão direito no som → **⌨ Definir atalho**.
 - **Parar tudo:** barra lateral → *Reprodução* → *Atalho “Parar tudo”*.
@@ -120,7 +120,7 @@ Aceita **F1–F24** sozinhas, ou qualquer tecla combinada com **Ctrl / Alt / Shi
 Barra lateral → **Replay** → *Gravar continuamente*.
 
 - Grava sempre os últimos **5 a 120 segundos** (padrão 10 s) do que você **ouve** no PC
-  (Discord, jogo…) e, se marcar *Incluir minha voz*, do seu microfone.
+  (chamada, jogo…) e, se marcar *Incluir minha voz*, do seu microfone.
 - **Salvar replay** (atalho ou *Salvar agora*) grava esse trecho num `.wav`.
 - **Tocar último replay** toca o último salvo no microfone.
 - Mudar o tempo gravado reinicia a gravação (o trecho anterior é descartado).
@@ -138,7 +138,7 @@ Aba **Gravados** ao lado de **Mesa**:
 
 | Seção | Opções |
 | --- | --- |
-| Microfone virtual (Discord) | Status do cabo, qual dispositivo usar, volume enviado e medidor |
+| Microfone virtual | Status do cabo, qual dispositivo usar, volume enviado e medidor |
 | Sua voz | Enviar o microfone junto, qual microfone, volume da voz |
 | Monitor | Ouvir os sons também no seu fone, qual saída, volume local |
 | Replay | Gravação contínua, tempo, atalhos, salvar, abrir pasta, ver gravados |
@@ -257,10 +257,10 @@ Decisões que importam:
 | --- | --- |
 | *Cabo virtual não encontrado* | Instale o VB-Cable, **reinicie o PC** e clique em **⟳**. |
 | Fica em *Iniciando áudio…* | O driver de áudio travou. Reinicie o PC; se repetir, desligue *Gravar continuamente*. |
-| Amigos não ouvem os sons | No Discord o dispositivo de entrada deve ser *CABLE Output*; confira se **Só pra mim** está desligado. |
+| Ninguém ouve os sons | No app de voz o microfone deve ser *CABLE Output*; confira se **Só pra mim** está desligado. |
 | Não ouço os sons | Ligue *Monitor → Ouvir os sons também* e escolha seu fone. |
 | Atalho “já está em uso” | Outro programa registrou a mesma combinação: escolha outra. |
-| Som cortado no Discord | Desligue a supressão de ruído e a detecção automática de sensibilidade. |
+| Som cortado na chamada | Desligue a supressão de ruído e a detecção automática de sensibilidade. |
 
 ## VB-Cable e licença
 
