@@ -8,6 +8,8 @@ Feito em Rust com [egui](https://github.com/emilk/egui) (interface),
 [cpal](https://github.com/RustAudio/cpal) (áudio WASAPI) e
 [rodio/symphonia](https://github.com/RustAudio/rodio) (decodificação).
 
+![Mesa de sons do EchoPad, com atalhos em cada botão e a barra lateral de áudio](docs/screenshots/mesa.png)
+
 ---
 
 ## Índice
@@ -132,6 +134,8 @@ Aba **Gravados** ao lado de **Mesa**:
 - ▶ toca, **+ Mesa** adiciona à mesa de sons. Os que já estão na mesa mostram **✓ Na mesa**.
 - Marque vários (ou *Selecionar todos*) e **Apagar**: eles vão para a **Lixeira** do Windows.
   Se algum estiver na mesa, o EchoPad avisa antes.
+
+![Aba Gravados com dois replays selecionados para apagar e dois marcados como “Na mesa”](docs/screenshots/gravados.png)
 
 ### Barra lateral
 
